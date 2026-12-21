@@ -159,3 +159,5 @@ Additional details and discussion are on the "Experimental" section of the forum
 ## Icons used
 
 Icons on courtesy of [ICONS8](https://icons8.com/).
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
